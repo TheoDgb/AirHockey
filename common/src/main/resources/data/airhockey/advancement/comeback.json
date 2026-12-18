@@ -1,0 +1,25 @@
+{
+  "parent": "airhockey:first_win",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "translate": "advancements.airhockey.comeback.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.comeback.description"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "airhockey:first_win",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": {
+      "translate": "advancements.airhockey.robot_slayer.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.robot_slayer.description"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

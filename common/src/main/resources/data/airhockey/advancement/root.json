@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "airhockey:air_hockey_table"
+    },
+    "title": {
+      "translate": "advancements.airhockey.root.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.root.description"
+    },
+    "background": "airhockey:gui/advancements/backgrounds/ice",
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

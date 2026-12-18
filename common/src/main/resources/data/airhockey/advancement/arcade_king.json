@@ -1,0 +1,25 @@
+{
+  "parent": "airhockey:first_win",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_helmet"
+    },
+    "title": {
+      "translate": "advancements.airhockey.arcade_king.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.arcade_king.description"
+    },
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

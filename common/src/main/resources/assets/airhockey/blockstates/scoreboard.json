@@ -1,0 +1,544 @@
+{
+  "variants": {
+    "column=0,facing=north,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_0"
+    },
+    "column=0,facing=east,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_0",
+      "y": 90
+    },
+    "column=0,facing=south,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_0",
+      "y": 180
+    },
+    "column=0,facing=west,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_0",
+      "y": 270
+    },
+    "column=0,facing=north,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_1"
+    },
+    "column=0,facing=east,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_1",
+      "y": 90
+    },
+    "column=0,facing=south,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_1",
+      "y": 180
+    },
+    "column=0,facing=west,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_0"
+    },
+    "column=1,facing=east,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_1"
+    },
+    "column=1,facing=east,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_1_1",
+      "y": 270
+    },
+    "column=2,facing=north,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_0"
+    },
+    "column=2,facing=east,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,row=0,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_1"
+    },
+    "column=2,facing=east,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_1",
+      "y": 90
+    },
+    "column=2,facing=south,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_1",
+      "y": 180
+    },
+    "column=2,facing=west,row=1,skin=classic": {
+      "model": "airhockey:block/scoreboard/classic_2_1",
+      "y": 270
+    },
+    "column=0,facing=north,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_0"
+    },
+    "column=0,facing=east,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_0",
+      "y": 90
+    },
+    "column=0,facing=south,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_0",
+      "y": 180
+    },
+    "column=0,facing=west,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_0",
+      "y": 270
+    },
+    "column=0,facing=north,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_1"
+    },
+    "column=0,facing=east,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_1",
+      "y": 90
+    },
+    "column=0,facing=south,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_1",
+      "y": 180
+    },
+    "column=0,facing=west,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_0"
+    },
+    "column=1,facing=east,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_1"
+    },
+    "column=1,facing=east,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_1_1",
+      "y": 270
+    },
+    "column=2,facing=north,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_0"
+    },
+    "column=2,facing=east,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,row=0,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_1"
+    },
+    "column=2,facing=east,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_1",
+      "y": 90
+    },
+    "column=2,facing=south,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_1",
+      "y": 180
+    },
+    "column=2,facing=west,row=1,skin=neon": {
+      "model": "airhockey:block/scoreboard/neon_2_1",
+      "y": 270
+    },
+    "column=0,facing=north,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_0"
+    },
+    "column=0,facing=east,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_0",
+      "y": 90
+    },
+    "column=0,facing=south,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_0",
+      "y": 180
+    },
+    "column=0,facing=west,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_0",
+      "y": 270
+    },
+    "column=0,facing=north,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_1"
+    },
+    "column=0,facing=east,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_1",
+      "y": 90
+    },
+    "column=0,facing=south,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_1",
+      "y": 180
+    },
+    "column=0,facing=west,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_0"
+    },
+    "column=1,facing=east,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_1"
+    },
+    "column=1,facing=east,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_1_1",
+      "y": 270
+    },
+    "column=2,facing=north,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_0"
+    },
+    "column=2,facing=east,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,row=0,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_1"
+    },
+    "column=2,facing=east,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_1",
+      "y": 90
+    },
+    "column=2,facing=south,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_1",
+      "y": 180
+    },
+    "column=2,facing=west,row=1,skin=tavern": {
+      "model": "airhockey:block/scoreboard/tavern_2_1",
+      "y": 270
+    },
+    "column=0,facing=north,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_0"
+    },
+    "column=0,facing=east,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_0",
+      "y": 90
+    },
+    "column=0,facing=south,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_0",
+      "y": 180
+    },
+    "column=0,facing=west,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_0",
+      "y": 270
+    },
+    "column=0,facing=north,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_1"
+    },
+    "column=0,facing=east,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_1",
+      "y": 90
+    },
+    "column=0,facing=south,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_1",
+      "y": 180
+    },
+    "column=0,facing=west,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_0"
+    },
+    "column=1,facing=east,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_1"
+    },
+    "column=1,facing=east,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_1_1",
+      "y": 270
+    },
+    "column=2,facing=north,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_0"
+    },
+    "column=2,facing=east,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,row=0,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_1"
+    },
+    "column=2,facing=east,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_1",
+      "y": 90
+    },
+    "column=2,facing=south,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_1",
+      "y": 180
+    },
+    "column=2,facing=west,row=1,skin=nether": {
+      "model": "airhockey:block/scoreboard/nether_2_1",
+      "y": 270
+    },
+    "column=0,facing=north,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_0"
+    },
+    "column=0,facing=east,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_0",
+      "y": 90
+    },
+    "column=0,facing=south,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_0",
+      "y": 180
+    },
+    "column=0,facing=west,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_0",
+      "y": 270
+    },
+    "column=0,facing=north,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_1"
+    },
+    "column=0,facing=east,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_1",
+      "y": 90
+    },
+    "column=0,facing=south,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_1",
+      "y": 180
+    },
+    "column=0,facing=west,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_0"
+    },
+    "column=1,facing=east,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_1"
+    },
+    "column=1,facing=east,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_1_1",
+      "y": 270
+    },
+    "column=2,facing=north,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_0"
+    },
+    "column=2,facing=east,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,row=0,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_1"
+    },
+    "column=2,facing=east,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_1",
+      "y": 90
+    },
+    "column=2,facing=south,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_1",
+      "y": 180
+    },
+    "column=2,facing=west,row=1,skin=cherry": {
+      "model": "airhockey:block/scoreboard/cherry_2_1",
+      "y": 270
+    },
+    "column=0,facing=north,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_0"
+    },
+    "column=0,facing=east,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_0",
+      "y": 90
+    },
+    "column=0,facing=south,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_0",
+      "y": 180
+    },
+    "column=0,facing=west,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_0",
+      "y": 270
+    },
+    "column=0,facing=north,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_1"
+    },
+    "column=0,facing=east,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_1",
+      "y": 90
+    },
+    "column=0,facing=south,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_1",
+      "y": 180
+    },
+    "column=0,facing=west,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_0_1",
+      "y": 270
+    },
+    "column=1,facing=north,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_0"
+    },
+    "column=1,facing=east,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_0",
+      "y": 90
+    },
+    "column=1,facing=south,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_0",
+      "y": 180
+    },
+    "column=1,facing=west,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_0",
+      "y": 270
+    },
+    "column=1,facing=north,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_1"
+    },
+    "column=1,facing=east,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_1",
+      "y": 90
+    },
+    "column=1,facing=south,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_1",
+      "y": 180
+    },
+    "column=1,facing=west,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_1_1",
+      "y": 270
+    },
+    "column=2,facing=north,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_0"
+    },
+    "column=2,facing=east,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_0",
+      "y": 90
+    },
+    "column=2,facing=south,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_0",
+      "y": 180
+    },
+    "column=2,facing=west,row=0,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_0",
+      "y": 270
+    },
+    "column=2,facing=north,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_1"
+    },
+    "column=2,facing=east,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_1",
+      "y": 90
+    },
+    "column=2,facing=south,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_1",
+      "y": 180
+    },
+    "column=2,facing=west,row=1,skin=end": {
+      "model": "airhockey:block/scoreboard/end_2_1",
+      "y": 270
+    }
+  }
+}

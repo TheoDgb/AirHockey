@@ -1,0 +1,24 @@
+{
+  "parent": "airhockey:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:slime_ball"
+    },
+    "title": {
+      "translate": "advancements.airhockey.first_goal.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.first_goal.description"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

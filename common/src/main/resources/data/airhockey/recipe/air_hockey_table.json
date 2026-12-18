@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "G": "minecraft:packed_ice",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "IRI",
+    "GGG",
+    "P P"
+  ],
+  "result": {
+    "id": "airhockey:air_hockey_table"
+  }
+}

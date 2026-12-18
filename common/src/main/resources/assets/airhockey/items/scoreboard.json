@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:block_state",
+    "block_state_property": "skin",
+    "cases": [
+      {
+        "when": "neon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "airhockey:item/scoreboard/neon"
+        }
+      },
+      {
+        "when": "tavern",
+        "model": {
+          "type": "minecraft:model",
+          "model": "airhockey:item/scoreboard/tavern"
+        }
+      },
+      {
+        "when": "nether",
+        "model": {
+          "type": "minecraft:model",
+          "model": "airhockey:item/scoreboard/nether"
+        }
+      },
+      {
+        "when": "cherry",
+        "model": {
+          "type": "minecraft:model",
+          "model": "airhockey:item/scoreboard/cherry"
+        }
+      },
+      {
+        "when": "end",
+        "model": {
+          "type": "minecraft:model",
+          "model": "airhockey:item/scoreboard/end"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "airhockey:item/scoreboard/classic"
+    }
+  }
+}

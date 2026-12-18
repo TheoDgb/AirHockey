@@ -1,0 +1,1354 @@
+{
+  "variants": {
+    "across=0,along=0,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_0_0"
+    },
+    "across=0,along=0,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_0"
+    },
+    "across=0,along=0,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_0"
+    },
+    "across=0,along=0,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_0"
+    },
+    "across=0,along=0,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_0"
+    },
+    "across=0,along=0,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_0_0"
+    },
+    "across=0,along=0,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_0_0",
+      "y": 90
+    },
+    "across=0,along=0,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_0",
+      "y": 90
+    },
+    "across=0,along=0,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_0",
+      "y": 90
+    },
+    "across=0,along=0,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_0",
+      "y": 90
+    },
+    "across=0,along=0,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_0",
+      "y": 90
+    },
+    "across=0,along=0,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_0_0",
+      "y": 90
+    },
+    "across=0,along=0,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_0_0",
+      "y": 180
+    },
+    "across=0,along=0,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_0",
+      "y": 180
+    },
+    "across=0,along=0,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_0",
+      "y": 180
+    },
+    "across=0,along=0,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_0",
+      "y": 180
+    },
+    "across=0,along=0,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_0",
+      "y": 180
+    },
+    "across=0,along=0,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_0_0",
+      "y": 180
+    },
+    "across=0,along=0,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_0_0",
+      "y": 270
+    },
+    "across=0,along=0,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_0",
+      "y": 270
+    },
+    "across=0,along=0,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_0",
+      "y": 270
+    },
+    "across=0,along=0,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_0",
+      "y": 270
+    },
+    "across=0,along=0,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_0",
+      "y": 270
+    },
+    "across=0,along=0,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_0_0",
+      "y": 270
+    },
+    "across=1,along=0,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_0_1"
+    },
+    "across=1,along=0,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_1"
+    },
+    "across=1,along=0,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_1"
+    },
+    "across=1,along=0,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_1"
+    },
+    "across=1,along=0,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_1"
+    },
+    "across=1,along=0,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_0_1"
+    },
+    "across=1,along=0,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_0_1",
+      "y": 90
+    },
+    "across=1,along=0,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_1",
+      "y": 90
+    },
+    "across=1,along=0,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_1",
+      "y": 90
+    },
+    "across=1,along=0,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_1",
+      "y": 90
+    },
+    "across=1,along=0,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_1",
+      "y": 90
+    },
+    "across=1,along=0,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_0_1",
+      "y": 90
+    },
+    "across=1,along=0,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_0_1",
+      "y": 180
+    },
+    "across=1,along=0,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_1",
+      "y": 180
+    },
+    "across=1,along=0,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_1",
+      "y": 180
+    },
+    "across=1,along=0,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_1",
+      "y": 180
+    },
+    "across=1,along=0,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_1",
+      "y": 180
+    },
+    "across=1,along=0,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_0_1",
+      "y": 180
+    },
+    "across=1,along=0,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_0_1",
+      "y": 270
+    },
+    "across=1,along=0,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_1",
+      "y": 270
+    },
+    "across=1,along=0,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_1",
+      "y": 270
+    },
+    "across=1,along=0,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_1",
+      "y": 270
+    },
+    "across=1,along=0,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_1",
+      "y": 270
+    },
+    "across=1,along=0,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_0_1",
+      "y": 270
+    },
+    "across=2,along=0,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_0_2"
+    },
+    "across=2,along=0,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_2"
+    },
+    "across=2,along=0,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_2"
+    },
+    "across=2,along=0,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_2"
+    },
+    "across=2,along=0,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_2"
+    },
+    "across=2,along=0,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_0_2"
+    },
+    "across=2,along=0,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_0_2",
+      "y": 90
+    },
+    "across=2,along=0,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_2",
+      "y": 90
+    },
+    "across=2,along=0,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_2",
+      "y": 90
+    },
+    "across=2,along=0,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_2",
+      "y": 90
+    },
+    "across=2,along=0,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_2",
+      "y": 90
+    },
+    "across=2,along=0,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_0_2",
+      "y": 90
+    },
+    "across=2,along=0,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_0_2",
+      "y": 180
+    },
+    "across=2,along=0,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_2",
+      "y": 180
+    },
+    "across=2,along=0,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_2",
+      "y": 180
+    },
+    "across=2,along=0,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_2",
+      "y": 180
+    },
+    "across=2,along=0,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_2",
+      "y": 180
+    },
+    "across=2,along=0,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_0_2",
+      "y": 180
+    },
+    "across=2,along=0,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_0_2",
+      "y": 270
+    },
+    "across=2,along=0,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_0_2",
+      "y": 270
+    },
+    "across=2,along=0,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_0_2",
+      "y": 270
+    },
+    "across=2,along=0,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_0_2",
+      "y": 270
+    },
+    "across=2,along=0,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_0_2",
+      "y": 270
+    },
+    "across=2,along=0,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_0_2",
+      "y": 270
+    },
+    "across=0,along=1,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_1_0"
+    },
+    "across=0,along=1,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_0"
+    },
+    "across=0,along=1,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_0"
+    },
+    "across=0,along=1,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_0"
+    },
+    "across=0,along=1,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_0"
+    },
+    "across=0,along=1,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_1_0"
+    },
+    "across=0,along=1,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_1_0",
+      "y": 90
+    },
+    "across=0,along=1,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_0",
+      "y": 90
+    },
+    "across=0,along=1,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_0",
+      "y": 90
+    },
+    "across=0,along=1,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_0",
+      "y": 90
+    },
+    "across=0,along=1,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_0",
+      "y": 90
+    },
+    "across=0,along=1,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_1_0",
+      "y": 90
+    },
+    "across=0,along=1,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_1_0",
+      "y": 180
+    },
+    "across=0,along=1,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_0",
+      "y": 180
+    },
+    "across=0,along=1,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_0",
+      "y": 180
+    },
+    "across=0,along=1,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_0",
+      "y": 180
+    },
+    "across=0,along=1,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_0",
+      "y": 180
+    },
+    "across=0,along=1,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_1_0",
+      "y": 180
+    },
+    "across=0,along=1,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_1_0",
+      "y": 270
+    },
+    "across=0,along=1,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_0",
+      "y": 270
+    },
+    "across=0,along=1,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_0",
+      "y": 270
+    },
+    "across=0,along=1,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_0",
+      "y": 270
+    },
+    "across=0,along=1,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_0",
+      "y": 270
+    },
+    "across=0,along=1,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_1_0",
+      "y": 270
+    },
+    "across=1,along=1,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_1_1"
+    },
+    "across=1,along=1,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_1"
+    },
+    "across=1,along=1,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_1"
+    },
+    "across=1,along=1,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_1"
+    },
+    "across=1,along=1,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_1"
+    },
+    "across=1,along=1,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_1_1"
+    },
+    "across=1,along=1,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_1_1",
+      "y": 90
+    },
+    "across=1,along=1,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_1",
+      "y": 90
+    },
+    "across=1,along=1,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_1",
+      "y": 90
+    },
+    "across=1,along=1,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_1",
+      "y": 90
+    },
+    "across=1,along=1,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_1",
+      "y": 90
+    },
+    "across=1,along=1,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_1_1",
+      "y": 90
+    },
+    "across=1,along=1,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_1_1",
+      "y": 180
+    },
+    "across=1,along=1,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_1",
+      "y": 180
+    },
+    "across=1,along=1,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_1",
+      "y": 180
+    },
+    "across=1,along=1,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_1",
+      "y": 180
+    },
+    "across=1,along=1,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_1",
+      "y": 180
+    },
+    "across=1,along=1,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_1_1",
+      "y": 180
+    },
+    "across=1,along=1,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_1_1",
+      "y": 270
+    },
+    "across=1,along=1,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_1",
+      "y": 270
+    },
+    "across=1,along=1,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_1",
+      "y": 270
+    },
+    "across=1,along=1,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_1",
+      "y": 270
+    },
+    "across=1,along=1,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_1",
+      "y": 270
+    },
+    "across=1,along=1,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_1_1",
+      "y": 270
+    },
+    "across=2,along=1,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_1_2"
+    },
+    "across=2,along=1,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_2"
+    },
+    "across=2,along=1,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_2"
+    },
+    "across=2,along=1,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_2"
+    },
+    "across=2,along=1,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_2"
+    },
+    "across=2,along=1,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_1_2"
+    },
+    "across=2,along=1,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_1_2",
+      "y": 90
+    },
+    "across=2,along=1,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_2",
+      "y": 90
+    },
+    "across=2,along=1,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_2",
+      "y": 90
+    },
+    "across=2,along=1,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_2",
+      "y": 90
+    },
+    "across=2,along=1,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_2",
+      "y": 90
+    },
+    "across=2,along=1,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_1_2",
+      "y": 90
+    },
+    "across=2,along=1,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_1_2",
+      "y": 180
+    },
+    "across=2,along=1,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_2",
+      "y": 180
+    },
+    "across=2,along=1,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_2",
+      "y": 180
+    },
+    "across=2,along=1,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_2",
+      "y": 180
+    },
+    "across=2,along=1,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_2",
+      "y": 180
+    },
+    "across=2,along=1,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_1_2",
+      "y": 180
+    },
+    "across=2,along=1,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_1_2",
+      "y": 270
+    },
+    "across=2,along=1,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_1_2",
+      "y": 270
+    },
+    "across=2,along=1,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_1_2",
+      "y": 270
+    },
+    "across=2,along=1,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_1_2",
+      "y": 270
+    },
+    "across=2,along=1,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_1_2",
+      "y": 270
+    },
+    "across=2,along=1,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_1_2",
+      "y": 270
+    },
+    "across=0,along=2,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_2_0"
+    },
+    "across=0,along=2,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_0"
+    },
+    "across=0,along=2,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_0"
+    },
+    "across=0,along=2,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_0"
+    },
+    "across=0,along=2,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_0"
+    },
+    "across=0,along=2,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_2_0"
+    },
+    "across=0,along=2,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_2_0",
+      "y": 90
+    },
+    "across=0,along=2,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_0",
+      "y": 90
+    },
+    "across=0,along=2,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_0",
+      "y": 90
+    },
+    "across=0,along=2,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_0",
+      "y": 90
+    },
+    "across=0,along=2,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_0",
+      "y": 90
+    },
+    "across=0,along=2,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_2_0",
+      "y": 90
+    },
+    "across=0,along=2,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_2_0",
+      "y": 180
+    },
+    "across=0,along=2,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_0",
+      "y": 180
+    },
+    "across=0,along=2,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_0",
+      "y": 180
+    },
+    "across=0,along=2,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_0",
+      "y": 180
+    },
+    "across=0,along=2,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_0",
+      "y": 180
+    },
+    "across=0,along=2,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_2_0",
+      "y": 180
+    },
+    "across=0,along=2,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_2_0",
+      "y": 270
+    },
+    "across=0,along=2,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_0",
+      "y": 270
+    },
+    "across=0,along=2,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_0",
+      "y": 270
+    },
+    "across=0,along=2,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_0",
+      "y": 270
+    },
+    "across=0,along=2,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_0",
+      "y": 270
+    },
+    "across=0,along=2,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_2_0",
+      "y": 270
+    },
+    "across=1,along=2,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_2_1"
+    },
+    "across=1,along=2,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_1"
+    },
+    "across=1,along=2,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_1"
+    },
+    "across=1,along=2,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_1"
+    },
+    "across=1,along=2,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_1"
+    },
+    "across=1,along=2,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_2_1"
+    },
+    "across=1,along=2,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_2_1",
+      "y": 90
+    },
+    "across=1,along=2,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_1",
+      "y": 90
+    },
+    "across=1,along=2,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_1",
+      "y": 90
+    },
+    "across=1,along=2,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_1",
+      "y": 90
+    },
+    "across=1,along=2,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_1",
+      "y": 90
+    },
+    "across=1,along=2,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_2_1",
+      "y": 90
+    },
+    "across=1,along=2,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_2_1",
+      "y": 180
+    },
+    "across=1,along=2,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_1",
+      "y": 180
+    },
+    "across=1,along=2,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_1",
+      "y": 180
+    },
+    "across=1,along=2,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_1",
+      "y": 180
+    },
+    "across=1,along=2,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_1",
+      "y": 180
+    },
+    "across=1,along=2,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_2_1",
+      "y": 180
+    },
+    "across=1,along=2,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_2_1",
+      "y": 270
+    },
+    "across=1,along=2,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_1",
+      "y": 270
+    },
+    "across=1,along=2,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_1",
+      "y": 270
+    },
+    "across=1,along=2,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_1",
+      "y": 270
+    },
+    "across=1,along=2,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_1",
+      "y": 270
+    },
+    "across=1,along=2,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_2_1",
+      "y": 270
+    },
+    "across=2,along=2,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_2_2"
+    },
+    "across=2,along=2,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_2"
+    },
+    "across=2,along=2,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_2"
+    },
+    "across=2,along=2,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_2"
+    },
+    "across=2,along=2,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_2"
+    },
+    "across=2,along=2,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_2_2"
+    },
+    "across=2,along=2,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_2_2",
+      "y": 90
+    },
+    "across=2,along=2,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_2",
+      "y": 90
+    },
+    "across=2,along=2,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_2",
+      "y": 90
+    },
+    "across=2,along=2,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_2",
+      "y": 90
+    },
+    "across=2,along=2,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_2",
+      "y": 90
+    },
+    "across=2,along=2,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_2_2",
+      "y": 90
+    },
+    "across=2,along=2,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_2_2",
+      "y": 180
+    },
+    "across=2,along=2,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_2",
+      "y": 180
+    },
+    "across=2,along=2,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_2",
+      "y": 180
+    },
+    "across=2,along=2,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_2",
+      "y": 180
+    },
+    "across=2,along=2,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_2",
+      "y": 180
+    },
+    "across=2,along=2,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_2_2",
+      "y": 180
+    },
+    "across=2,along=2,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_2_2",
+      "y": 270
+    },
+    "across=2,along=2,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_2_2",
+      "y": 270
+    },
+    "across=2,along=2,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_2_2",
+      "y": 270
+    },
+    "across=2,along=2,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_2_2",
+      "y": 270
+    },
+    "across=2,along=2,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_2_2",
+      "y": 270
+    },
+    "across=2,along=2,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_2_2",
+      "y": 270
+    },
+    "across=0,along=3,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_3_0"
+    },
+    "across=0,along=3,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_0"
+    },
+    "across=0,along=3,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_0"
+    },
+    "across=0,along=3,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_0"
+    },
+    "across=0,along=3,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_0"
+    },
+    "across=0,along=3,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_3_0"
+    },
+    "across=0,along=3,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_3_0",
+      "y": 90
+    },
+    "across=0,along=3,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_0",
+      "y": 90
+    },
+    "across=0,along=3,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_0",
+      "y": 90
+    },
+    "across=0,along=3,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_0",
+      "y": 90
+    },
+    "across=0,along=3,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_0",
+      "y": 90
+    },
+    "across=0,along=3,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_3_0",
+      "y": 90
+    },
+    "across=0,along=3,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_3_0",
+      "y": 180
+    },
+    "across=0,along=3,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_0",
+      "y": 180
+    },
+    "across=0,along=3,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_0",
+      "y": 180
+    },
+    "across=0,along=3,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_0",
+      "y": 180
+    },
+    "across=0,along=3,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_0",
+      "y": 180
+    },
+    "across=0,along=3,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_3_0",
+      "y": 180
+    },
+    "across=0,along=3,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_3_0",
+      "y": 270
+    },
+    "across=0,along=3,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_0",
+      "y": 270
+    },
+    "across=0,along=3,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_0",
+      "y": 270
+    },
+    "across=0,along=3,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_0",
+      "y": 270
+    },
+    "across=0,along=3,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_0",
+      "y": 270
+    },
+    "across=0,along=3,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_3_0",
+      "y": 270
+    },
+    "across=1,along=3,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_3_1"
+    },
+    "across=1,along=3,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_1"
+    },
+    "across=1,along=3,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_1"
+    },
+    "across=1,along=3,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_1"
+    },
+    "across=1,along=3,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_1"
+    },
+    "across=1,along=3,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_3_1"
+    },
+    "across=1,along=3,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_3_1",
+      "y": 90
+    },
+    "across=1,along=3,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_1",
+      "y": 90
+    },
+    "across=1,along=3,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_1",
+      "y": 90
+    },
+    "across=1,along=3,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_1",
+      "y": 90
+    },
+    "across=1,along=3,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_1",
+      "y": 90
+    },
+    "across=1,along=3,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_3_1",
+      "y": 90
+    },
+    "across=1,along=3,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_3_1",
+      "y": 180
+    },
+    "across=1,along=3,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_1",
+      "y": 180
+    },
+    "across=1,along=3,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_1",
+      "y": 180
+    },
+    "across=1,along=3,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_1",
+      "y": 180
+    },
+    "across=1,along=3,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_1",
+      "y": 180
+    },
+    "across=1,along=3,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_3_1",
+      "y": 180
+    },
+    "across=1,along=3,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_3_1",
+      "y": 270
+    },
+    "across=1,along=3,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_1",
+      "y": 270
+    },
+    "across=1,along=3,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_1",
+      "y": 270
+    },
+    "across=1,along=3,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_1",
+      "y": 270
+    },
+    "across=1,along=3,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_1",
+      "y": 270
+    },
+    "across=1,along=3,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_3_1",
+      "y": 270
+    },
+    "across=2,along=3,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_3_2"
+    },
+    "across=2,along=3,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_2"
+    },
+    "across=2,along=3,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_2"
+    },
+    "across=2,along=3,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_2"
+    },
+    "across=2,along=3,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_2"
+    },
+    "across=2,along=3,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_3_2"
+    },
+    "across=2,along=3,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_3_2",
+      "y": 90
+    },
+    "across=2,along=3,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_2",
+      "y": 90
+    },
+    "across=2,along=3,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_2",
+      "y": 90
+    },
+    "across=2,along=3,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_2",
+      "y": 90
+    },
+    "across=2,along=3,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_2",
+      "y": 90
+    },
+    "across=2,along=3,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_3_2",
+      "y": 90
+    },
+    "across=2,along=3,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_3_2",
+      "y": 180
+    },
+    "across=2,along=3,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_2",
+      "y": 180
+    },
+    "across=2,along=3,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_2",
+      "y": 180
+    },
+    "across=2,along=3,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_2",
+      "y": 180
+    },
+    "across=2,along=3,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_2",
+      "y": 180
+    },
+    "across=2,along=3,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_3_2",
+      "y": 180
+    },
+    "across=2,along=3,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_3_2",
+      "y": 270
+    },
+    "across=2,along=3,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_3_2",
+      "y": 270
+    },
+    "across=2,along=3,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_3_2",
+      "y": 270
+    },
+    "across=2,along=3,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_3_2",
+      "y": 270
+    },
+    "across=2,along=3,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_3_2",
+      "y": 270
+    },
+    "across=2,along=3,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_3_2",
+      "y": 270
+    },
+    "across=0,along=4,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_4_0"
+    },
+    "across=0,along=4,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_0"
+    },
+    "across=0,along=4,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_0"
+    },
+    "across=0,along=4,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_0"
+    },
+    "across=0,along=4,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_0"
+    },
+    "across=0,along=4,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_4_0"
+    },
+    "across=0,along=4,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_4_0",
+      "y": 90
+    },
+    "across=0,along=4,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_0",
+      "y": 90
+    },
+    "across=0,along=4,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_0",
+      "y": 90
+    },
+    "across=0,along=4,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_0",
+      "y": 90
+    },
+    "across=0,along=4,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_0",
+      "y": 90
+    },
+    "across=0,along=4,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_4_0",
+      "y": 90
+    },
+    "across=0,along=4,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_4_0",
+      "y": 180
+    },
+    "across=0,along=4,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_0",
+      "y": 180
+    },
+    "across=0,along=4,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_0",
+      "y": 180
+    },
+    "across=0,along=4,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_0",
+      "y": 180
+    },
+    "across=0,along=4,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_0",
+      "y": 180
+    },
+    "across=0,along=4,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_4_0",
+      "y": 180
+    },
+    "across=0,along=4,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_4_0",
+      "y": 270
+    },
+    "across=0,along=4,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_0",
+      "y": 270
+    },
+    "across=0,along=4,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_0",
+      "y": 270
+    },
+    "across=0,along=4,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_0",
+      "y": 270
+    },
+    "across=0,along=4,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_0",
+      "y": 270
+    },
+    "across=0,along=4,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_4_0",
+      "y": 270
+    },
+    "across=1,along=4,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_4_1"
+    },
+    "across=1,along=4,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_1"
+    },
+    "across=1,along=4,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_1"
+    },
+    "across=1,along=4,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_1"
+    },
+    "across=1,along=4,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_1"
+    },
+    "across=1,along=4,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_4_1"
+    },
+    "across=1,along=4,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_4_1",
+      "y": 90
+    },
+    "across=1,along=4,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_1",
+      "y": 90
+    },
+    "across=1,along=4,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_1",
+      "y": 90
+    },
+    "across=1,along=4,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_1",
+      "y": 90
+    },
+    "across=1,along=4,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_1",
+      "y": 90
+    },
+    "across=1,along=4,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_4_1",
+      "y": 90
+    },
+    "across=1,along=4,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_4_1",
+      "y": 180
+    },
+    "across=1,along=4,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_1",
+      "y": 180
+    },
+    "across=1,along=4,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_1",
+      "y": 180
+    },
+    "across=1,along=4,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_1",
+      "y": 180
+    },
+    "across=1,along=4,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_1",
+      "y": 180
+    },
+    "across=1,along=4,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_4_1",
+      "y": 180
+    },
+    "across=1,along=4,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_4_1",
+      "y": 270
+    },
+    "across=1,along=4,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_1",
+      "y": 270
+    },
+    "across=1,along=4,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_1",
+      "y": 270
+    },
+    "across=1,along=4,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_1",
+      "y": 270
+    },
+    "across=1,along=4,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_1",
+      "y": 270
+    },
+    "across=1,along=4,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_4_1",
+      "y": 270
+    },
+    "across=2,along=4,facing=north,skin=classic": {
+      "model": "airhockey:block/doubles_4_2"
+    },
+    "across=2,along=4,facing=north,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_2"
+    },
+    "across=2,along=4,facing=north,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_2"
+    },
+    "across=2,along=4,facing=north,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_2"
+    },
+    "across=2,along=4,facing=north,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_2"
+    },
+    "across=2,along=4,facing=north,skin=end": {
+      "model": "airhockey:block/end/doubles_4_2"
+    },
+    "across=2,along=4,facing=east,skin=classic": {
+      "model": "airhockey:block/doubles_4_2",
+      "y": 90
+    },
+    "across=2,along=4,facing=east,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_2",
+      "y": 90
+    },
+    "across=2,along=4,facing=east,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_2",
+      "y": 90
+    },
+    "across=2,along=4,facing=east,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_2",
+      "y": 90
+    },
+    "across=2,along=4,facing=east,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_2",
+      "y": 90
+    },
+    "across=2,along=4,facing=east,skin=end": {
+      "model": "airhockey:block/end/doubles_4_2",
+      "y": 90
+    },
+    "across=2,along=4,facing=south,skin=classic": {
+      "model": "airhockey:block/doubles_4_2",
+      "y": 180
+    },
+    "across=2,along=4,facing=south,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_2",
+      "y": 180
+    },
+    "across=2,along=4,facing=south,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_2",
+      "y": 180
+    },
+    "across=2,along=4,facing=south,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_2",
+      "y": 180
+    },
+    "across=2,along=4,facing=south,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_2",
+      "y": 180
+    },
+    "across=2,along=4,facing=south,skin=end": {
+      "model": "airhockey:block/end/doubles_4_2",
+      "y": 180
+    },
+    "across=2,along=4,facing=west,skin=classic": {
+      "model": "airhockey:block/doubles_4_2",
+      "y": 270
+    },
+    "across=2,along=4,facing=west,skin=neon": {
+      "model": "airhockey:block/neon/doubles_4_2",
+      "y": 270
+    },
+    "across=2,along=4,facing=west,skin=tavern": {
+      "model": "airhockey:block/tavern/doubles_4_2",
+      "y": 270
+    },
+    "across=2,along=4,facing=west,skin=nether": {
+      "model": "airhockey:block/nether/doubles_4_2",
+      "y": 270
+    },
+    "across=2,along=4,facing=west,skin=cherry": {
+      "model": "airhockey:block/cherry/doubles_4_2",
+      "y": 270
+    },
+    "across=2,along=4,facing=west,skin=end": {
+      "model": "airhockey:block/end/doubles_4_2",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "airhockey:item/air_hockey_table_doubles",
+  "textures": {
+    "particle": "airhockey:block/tavern/body",
+    "body": "airhockey:block/tavern/body",
+    "rim": "airhockey:block/tavern/rim",
+    "leg": "airhockey:block/tavern/leg",
+    "end0": "airhockey:block/tavern/rim_red",
+    "end2": "airhockey:block/tavern/rim_blue",
+    "s00": "airhockey:block/tavern/doubles_0_0",
+    "s01": "airhockey:block/tavern/doubles_0_1",
+    "s02": "airhockey:block/tavern/doubles_0_2",
+    "s10": "airhockey:block/tavern/doubles_1_0",
+    "s11": "airhockey:block/tavern/doubles_1_1",
+    "s12": "airhockey:block/tavern/doubles_1_2",
+    "s20": "airhockey:block/tavern/doubles_2_0",
+    "s21": "airhockey:block/tavern/doubles_2_1",
+    "s22": "airhockey:block/tavern/doubles_2_2",
+    "s30": "airhockey:block/tavern/doubles_3_0",
+    "s31": "airhockey:block/tavern/doubles_3_1",
+    "s32": "airhockey:block/tavern/doubles_3_2",
+    "s40": "airhockey:block/tavern/doubles_4_0",
+    "s41": "airhockey:block/tavern/doubles_4_1",
+    "s42": "airhockey:block/tavern/doubles_4_2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "airhockey:block/doubles_0_2",
+  "textures": {
+    "particle": "airhockey:block/cherry/body",
+    "body": "airhockey:block/cherry/body",
+    "rim": "airhockey:block/cherry/rim",
+    "end": "airhockey:block/cherry/rim_red",
+    "leg": "airhockey:block/cherry/leg",
+    "surface": "airhockey:block/cherry/doubles_0_2"
+  }
+}

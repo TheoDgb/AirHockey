@@ -1,0 +1,25 @@
+{
+  "parent": "airhockey:first_win",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "translate": "advancements.airhockey.clean_sheet.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.clean_sheet.description"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

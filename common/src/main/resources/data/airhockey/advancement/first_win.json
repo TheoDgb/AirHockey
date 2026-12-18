@@ -1,0 +1,24 @@
+{
+  "parent": "airhockey:first_goal",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "translate": "advancements.airhockey.first_win.title"
+    },
+    "description": {
+      "translate": "advancements.airhockey.first_win.description"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

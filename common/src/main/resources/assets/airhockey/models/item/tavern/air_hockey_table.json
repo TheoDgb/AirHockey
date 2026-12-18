@@ -1,0 +1,17 @@
+{
+  "parent": "airhockey:item/air_hockey_table",
+  "textures": {
+    "particle": "airhockey:block/tavern/body",
+    "body": "airhockey:block/tavern/body",
+    "rim": "airhockey:block/tavern/rim",
+    "leg": "airhockey:block/tavern/leg",
+    "end0": "airhockey:block/tavern/rim_red",
+    "end2": "airhockey:block/tavern/rim_blue",
+    "s00": "airhockey:block/tavern/surface_0_0",
+    "s01": "airhockey:block/tavern/surface_0_1",
+    "s10": "airhockey:block/tavern/surface_1_0",
+    "s11": "airhockey:block/tavern/surface_1_1",
+    "s20": "airhockey:block/tavern/surface_2_0",
+    "s21": "airhockey:block/tavern/surface_2_1"
+  }
+}

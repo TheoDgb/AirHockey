@@ -1,0 +1,11 @@
+{
+  "parent": "airhockey:block/doubles_4_0",
+  "textures": {
+    "particle": "airhockey:block/tavern/body",
+    "body": "airhockey:block/tavern/body",
+    "rim": "airhockey:block/tavern/rim",
+    "end": "airhockey:block/tavern/rim_blue",
+    "leg": "airhockey:block/tavern/leg",
+    "surface": "airhockey:block/tavern/doubles_4_0"
+  }
+}
