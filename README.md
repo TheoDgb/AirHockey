@@ -1,6 +1,6 @@
 <img src="docs/media/airhockey-icon-x536.png" alt="Air Hockey" width="18%">
 
-<a href="https://modrinth.com/mod/disc-fx"><img src="https://img.shields.io/modrinth/dt/ZUkUHMhL?style=for-the-badge&logo=modrinth&color=%2300AF5C" alt="Modrinth downloads"></a>
+<a href="https://modrinth.com/mod/air-hockey"><img src="https://img.shields.io/modrinth/dt/ZUkUHMhL?style=for-the-badge&logo=modrinth&color=%2300AF5C" alt="Modrinth downloads"></a>
 
 ## About
 
