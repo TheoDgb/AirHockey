@@ -24,8 +24,6 @@ Play air hockey with your friends in 1v1 or 2v2, or against bots. Move the malle
   </tr>
 </table>
 
-
-
 ## How to play
 
 1. Craft a table and right-click the half you want to play on.
